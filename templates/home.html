@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Face Recognition App</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      background: linear-gradient(to right, #468aaa, #333);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 400px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 40px;
+      font-size: 30px;
+    }
+
+    .register-btn,
+    .identify-btn {
+      width: 90%;
+      padding: 14px;
+      border: none;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 16px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 12px auto;
+    }
+    .view-users-btn {
+  width: 90%;
+  padding: 14px;
+  background-color: #6f42c1; /* Purple */
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px auto;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-users-btn:hover {
+  background-color: #5936a3;
+}
+
+    .register-btn {
+      background-color: #28a745; /* Green */
+    }
+
+    .register-btn:hover {
+      background-color: #218838;
+    }
+
+    .identify-btn {
+      background-color: #007bff; /* Blue */
+    }
+
+    .identify-btn:hover {
+      background-color: #0069d9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fas fa-smile-beam"></i> Welcome to Face App</h1>
+
+    <!-- Register Face Button -->
+ <a href="/register" class="register-btn">
+  <i class="fas fa-user-plus"></i> Register Face
+</a>
+
+    <!-- Identify Face Button -->
+    <a href="/video" class="identify-btn">
+      <i class="fas fa-video"></i> Identify Me
+    </a>
+
+    <!-- View Users Button -->
+<a href="{{ url_for('show_users') }}" class="view-users-btn">
+  <i class="fas fa-users"></i> View Registered Users
+</a>
+
+  </div>
+</body>
+</html>
